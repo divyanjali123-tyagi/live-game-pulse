@@ -1,0 +1,32 @@
+[
+  {
+    "game": "Counter-Strike 2",
+    "app_id": 730,
+    "player_count": 1267382,
+    "timestamp": "2026-12-05 14:59:02"
+  },
+  {
+    "game": "Dota 2",
+    "app_id": 570,
+    "player_count": 1089758,
+    "timestamp": "2026-12-05 14:59:02"
+  },
+  {
+    "game": "PUBG",
+    "app_id": 578080,
+    "player_count": 803938,
+    "timestamp": "2026-12-05 14:59:02"
+  },
+  {
+    "game": "Apex Legends",
+    "app_id": 1172470,
+    "player_count": 221615,
+    "timestamp": "2026-12-05 14:59:02"
+  },
+  {
+    "game": "GTA V",
+    "app_id": 271590,
+    "player_count": 93334,
+    "timestamp": "2026-12-05 14:59:02"
+  }
+]
